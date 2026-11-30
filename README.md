@@ -8,6 +8,10 @@ Part of the web3-daily series: [web3-daily](https://github.com/rsronihasan5/web3
 
 ## Posts
 
+### 2026-11-30
+
+- [Crypto market: a green day inside a red month — $2.05 trillion, fear still extreme](./posts/2026-11-30/02-crypto-market.md)
+
 ### 2026-11-29
 
 - [Crypto market stays red — $2.04 trillion and shrinking, fear at 10](./posts/2026-11-29/02-crypto-market.md)
