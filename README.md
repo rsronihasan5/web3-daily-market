@@ -8,6 +8,10 @@ Part of the web3-daily series: [web3-daily](https://github.com/rsronihasan5/web3
 
 ## Posts
 
+### 2026-12-02
+
+- [Crypto market: total cap slips 2.4% to $2.08T — BTC dominance holds at 57.7%, fear still extreme](./posts/2026-12-02/02-crypto-market.md)
+
 ### 2026-12-01
 
 - [Crypto market: a mixed start to December — alts green, BTC flat, fear still extreme](./posts/2026-12-01/02-crypto-market.md)
