@@ -8,6 +8,10 @@ Part of the web3-daily series: [web3-daily](https://github.com/rsronihasan5/web3
 
 ## Posts
 
+### 2026-12-04
+
+- [Crypto market: total cap falls 9.4% to $1.92T — a red day across the board, fear at rock bottom](./posts/2026-12-04/02-crypto-market.md)
+
 ### 2026-12-03
 
 - [Crypto market: total cap falls 3.5% to $2.06T — BTC under $60K, fear at 13](./posts/2026-12-03/02-crypto-market.md)
