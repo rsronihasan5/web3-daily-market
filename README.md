@@ -8,6 +8,10 @@ Part of the web3-daily series: [web3-daily](https://github.com/rsronihasan5/web3
 
 ## Posts
 
+### 2026-12-06
+
+- [Crypto market: total cap ~$1.65T — still falling, but the bleeding is slowing](./posts/2026-12-06/02-crypto-market.md)
+
 ### 2026-12-05
 
 - [Crypto market: total cap falls to ~$1.65T — down 16% in a day, fear at rock bottom](./posts/2026-12-05/02-crypto-market.md)
