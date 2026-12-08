@@ -8,6 +8,10 @@ Part of the web3-daily series: [web3-daily](https://github.com/rsronihasan5/web3
 
 ## Posts
 
+### 2026-12-08
+
+- [Crypto market: total cap ~$1.73T — the bounce stalls as the Fed decision looms](./posts/2026-12-08/02-crypto-market.md)
+
 ### 2026-12-07
 
 - [Crypto market: total cap ~$1.75T — a broad rebound, but the week is still down 20%](./posts/2026-12-07/02-crypto-market.md)
