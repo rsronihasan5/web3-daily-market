@@ -8,6 +8,10 @@ Part of the web3-daily series: [web3-daily](https://github.com/rsronihasan5/web3
 
 ## Posts
 
+### 2026-12-10
+
+- [Crypto market: total cap ~$1.8T — a broad bounce, but still Extreme Fear](./posts/2026-12-10/02-crypto-market.md)
+
 ### 2026-12-09
 
 - [Crypto market: total cap ~$1.75T — red across the board, except one standout](./posts/2026-12-09/02-crypto-market.md)
