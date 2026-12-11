@@ -8,6 +8,10 @@ Part of the web3-daily series: [web3-daily](https://github.com/rsronihasan5/web3
 
 ## Posts
 
+### 2026-12-11
+
+- [Crypto market: the Fed wipes out Wednesday's bounce — total cap back to ~$1.73 trillion](./posts/2026-12-11/02-crypto-market.md)
+
 ### 2026-12-10
 
 - [Crypto market: total cap ~$1.8T — a broad bounce, but still Extreme Fear](./posts/2026-12-10/02-crypto-market.md)
