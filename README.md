@@ -8,6 +8,10 @@ Part of the web3-daily series: [web3-daily](https://github.com/rsronihasan5/web3
 
 ## Posts
 
+### 2026-12-14
+
+- [Crypto market: ~$1.73 trillion, BTC dominance climbs to ~55% — defensive, not recovering](./posts/2026-12-14/02-crypto-market.md)
+
 ### 2026-12-13
 
 - [Crypto market: ~$1.76 trillion on a quiet Sunday — BTC and ETH lead, SOL still lags](./posts/2026-12-13/02-crypto-market.md)
