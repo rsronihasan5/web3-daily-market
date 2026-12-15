@@ -8,6 +8,10 @@ Part of the web3-daily series: [web3-daily](https://github.com/rsronihasan5/web3
 
 ## Posts
 
+### 2026-12-15
+
+- [Crypto market: ~$1.7 trillion, down ~4% — ETH leads the fall, fear hits 5](./posts/2026-12-15/02-crypto-market.md)
+
 ### 2026-12-14
 
 - [Crypto market: ~$1.73 trillion, BTC dominance climbs to ~55% — defensive, not recovering](./posts/2026-12-14/02-crypto-market.md)
