@@ -8,6 +8,10 @@ Part of the web3-daily series: [web3-daily](https://github.com/rsronihasan5/web3
 
 ## Posts
 
+### 2026-12-18
+
+- [Crypto market: ~$1.69 trillion, dominance ~53% — ETH leads the bounce while BTC lags, fear still at 8](./posts/2026-12-18/02-crypto-market.md)
+
 ### 2026-12-17
 
 - [Crypto market: ~$1.67 trillion, dominance ~53–54% — majors stabilise, USDT still ahead of ETH](./posts/2026-12-17/02-crypto-market.md)
