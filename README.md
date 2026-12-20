@@ -8,6 +8,10 @@ Part of the web3-daily series: [web3-daily](https://github.com/rsronihasan5/web3
 
 ## Posts
 
+### 2026-12-20
+
+- [Crypto market: ~$1.77 trillion, dominance ~53.4% — ETH leads the week, Sunday cools, fear 12–13](./posts/2026-12-20/02-crypto-market.md)
+
 ### 2026-12-19
 
 - [Crypto market: ~$1.76 trillion, dominance ~53% — ETH flips USDT back, breadth broad, fear still 12](./posts/2026-12-19/02-crypto-market.md)
