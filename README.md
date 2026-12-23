@@ -8,6 +8,10 @@ Part of the web3-daily series: [web3-daily](https://github.com/rsronihasan5/web3
 
 ## Posts
 
+### 2026-12-23
+
+- [Crypto market: ~$1.76–1.79 trillion, dominance ~54% — Zcash leads a quantum-relief rally, fear still 10–12](./posts/2026-12-23/02-crypto-market.md)
+
 ### 2026-12-22
 
 - [Crypto market: ~$1.70 trillion, dominance ~53% — broad red day, weekly green majors, fear back to 12](./posts/2026-12-22/02-crypto-market.md)
