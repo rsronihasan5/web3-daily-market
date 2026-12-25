@@ -8,6 +8,10 @@ Part of the web3-daily series: [web3-daily](https://github.com/rsronihasan5/web3
 
 ## Posts
 
+### 2026-12-25
+
+- [Crypto market, 25 December: BTC leads, ETH lags, dominance ~54–55%, fear still extreme](./posts/2026-12-25/02-crypto-market.md)
+
 ### 2026-12-24
 
 - [Crypto market: ~$1.75–1.76 trillion, dominance ~53.8% — Zcash fades, Venice leads, fear 10–13](./posts/2026-12-24/02-crypto-market.md)
